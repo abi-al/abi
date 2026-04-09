@@ -56,6 +56,8 @@ docs/
 │
 ├── list/                          # Word lists, frequency lists, and other lexical resources
 │
+├── researches/                        # Research papers, studies, and experimental reports
+│
 ├── technology/                    # Digital tools, APIs, NLP, and AI integration
 │   ├── keyboard-layouts.md
 │   ├── unicode-support.md
@@ -77,6 +79,7 @@ docs/
   - Each major section from Abi-Design.txt has a corresponding file for detailed documentation and expansion.
   - `curriculum/`: CEFR-aligned modules for structured language learning (A1–C2).
   - `list/`: Word lists, frequency lists, and other lexical resources.
+  - `researches/`: Peer-reviewed research papers, experimental studies, and theoretical reports (e.g., Abi-Tone-System-Accessibility-Research-v0.1.0.md).
   - `technology/`: Integration guides for digital tools, APIs, NLP, and AI.
   - `roadmap.md`: Living roadmap and changelog.
   - `references.md`: Bibliography and further reading.

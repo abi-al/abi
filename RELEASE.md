@@ -12,12 +12,13 @@ This is the initial public release of the Abi Universal Tonal Auxiliary Language
 ---
 
 ## Included in this Release
-- **Abi-Design.txt**: Full language specification (phonetics, tones, grammar, orthography, sociolinguistics, and more)
-- **Abi-roadmap.txt**: Detailed, actionable development roadmap
+- **Abi-Design.md**: Full language specification (phonetics, tones, grammar, orthography, sociolinguistics, and more)
+- **Abi-roadmap.md**: Detailed, actionable development roadmap
 - **Folder-Structure.md**: Project and documentation structure, with section mapping
 - **README.md**: Project overview, version info, and quickstart
 - **LICENSE.md**: Open license for use and contribution
-- **docs/**: Directory for all future documentation, curriculum, and technical resources
+- **docs/**: Directory for all documentation, curriculum, technical resources, and research
+	- **docs/researches/Abi-Tone-System-Accessibility-Research-v0.1.0.md**: Peer-reviewed research paper on tone system accessibility
 
 ---
 
@@ -42,4 +43,4 @@ This is the initial public release of the Abi Universal Tonal Auxiliary Language
 
 ---
 
-For more information, see the [README.md](README.md) and [Abi-Design.txt](Abi-Design.txt).
+For more information, see the [README.md](README.md) and [Abi-Design.md](Abi-Design.md).

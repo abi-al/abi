@@ -1,48 +1,48 @@
 
-Version: v0.1.0
-Release Date: April 9, 2026
-Author: Phạm Ngọc Thanh Nhân (Brian Pham)
+# Abi: A Universal Tonal Auxiliary Language
 
-============================================================
-Abi: A Universal Tonal Auxiliary Language
-============================================================
+**Version:** v0.1.1  
+**Release Date:** April 9, 2026  
+**Author:** Phạm Ngọc Thanh Nhân (Brian Pham)
 
-Overview
---------
+---
+
+## Overview
+
 Abi is a universal tonal auxiliary language, symbolically structured as a family:
 
-	- Abi (CVCV: a-b-i): The "child" — first sound, origin, and universal starting point for speech and communication. Abi is the child of Bani and Mami.
-	- Bani (CVCV: b-a-n-i): The "papa" — foundation, beginning, and base. Bani provides structure and support.
-	- Mami (CVCV: m-a-m-i): The "mama" — connection, togetherness, and unity. Mami nurtures understanding.
+- **Abi** (CVCV: a-b-i): The "child" — first sound, origin, and universal starting point for speech and communication. Abi is the child of Bani and Mami.
+- **Bani** (CVCV: b-a-n-i): The "papa" — foundation, beginning, and base. Bani provides structure and support.
+- **Mami** (CVCV: m-a-m-i): The "mama" — connection, togetherness, and unity. Mami nurtures understanding.
 
 Abi is designed for maximal accessibility, clarity, and global connection. The language is structured in three symbolic levels, each representing a stage of communicative development:
-	- Abi: Foundational level (“first sound” or “origin”)
-	- Bani: Building level (“foundation” or “beginning”)
-	- Mami: Connecting level (“connection” or “together”)
+- **Abi:** Foundational level (“first sound” or “origin”)
+- **Bani:** Building level (“foundation” or “beginning”)
+- **Mami:** Connecting level (“connection” or “together”)
 
-Why a Tonal Language?
----------------------
+## Why a Tonal Language?
+
 Abi uses tone to maximize communicative efficiency, inclusivity, and clarity for a global audience. Key reasons:
-	- Tone encodes more meanings with fewer sounds, supporting a small, accessible inventory.
-	- Over 60% of the world’s languages use tone; it is globally familiar.
-	- Tonal contrasts are highly salient, aiding perception and learning.
-	- Modern speech technology supports tone as reliably as segments.
-	- A tonal system allows Abi to remain maximally simple and inclusive.
+- Tone encodes more meanings with fewer sounds, supporting a small, accessible inventory.
+- Over 60% of the world’s languages use tone; it is globally familiar.
+- Tonal contrasts are highly salient, aiding perception and learning.
+- Modern speech technology supports tone as reliably as segments.
+- A tonal system allows Abi to remain maximally simple and inclusive.
 
-References:
-	- Maddieson, I. (2013). Tone. In Dryer & Haspelmath (eds.), The World Atlas of Language Structures Online.
-	- Yip, M. (2002). Tone. Cambridge University Press.
-	- Best, C. T., et al. (2016). Perception of non-native tonal contrasts.
-	- Kuhl, P. K. (2004). Early language acquisition: Cracking the speech code.
-	- Wong, P. C. M., et al. (2012). Tone perception and word learning in children.
-	- Burnham, D., et al. (2014). Tone and non-tone language infants’ perception of lexical tone.
-	- Li, A., et al. (2013). Speech recognition for tonal languages.
+### References
+- Maddieson, I. (2013). Tone. In Dryer & Haspelmath (eds.), The World Atlas of Language Structures Online.
+- Yip, M. (2002). Tone. Cambridge University Press.
+- Best, C. T., et al. (2016). Perception of non-native tonal contrasts.
+- Kuhl, P. K. (2004). Early language acquisition: Cracking the speech code.
+- Wong, P. C. M., et al. (2012). Tone perception and word learning in children.
+- Burnham, D., et al. (2014). Tone and non-tone language infants’ perception of lexical tone.
+- Li, A., et al. (2013). Speech recognition for tonal languages.
 
-Language Names and Meanings
----------------------------
-	- Abi: “First sound” or “origin.”
-	- Bani: “Foundation” or “beginning.”
-	- Mami: “Connection” or “together.”
+## Language Names and Meanings
+
+- **Abi:** “First sound” or “origin.”
+- **Bani:** “Foundation” or “beginning.”
+- **Mami:** “Connection” or “together.”
 
 Linguistic Foundations
 ---------------------
